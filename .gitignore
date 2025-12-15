@@ -1,0 +1,53 @@
+# Python
+**/__pycache__
+*.egg-info
+*.pyc
+*.pyo
+
+# Environment
+.env
+.env.*
+venv*/
+
+# macOS
+**/.DS_Store
+
+# APK files
+target_apps/*.apk
+droidAgentGemini/target_apps/*.apk
+
+# Large data directories (excluded to keep repo size manageable)
+apk_repos/
+OLD_RESULTS/
+results/
+Instructions/
+
+# Evaluation data
+evaluation/data
+evaluation/baselines
+evaluation/ablation
+evaluation/data_new
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Test output
+test_profiler_output/
+
+# Android build outputs and secrets
+**/build/
+**/*.apk
+**/local.properties
+**/google-services.json
+**/session_analytics.tap
+**/session_analytics_to_send/
+
+# Virtual environments
+**/venv*/
+droidAgentGemini/venv310/
+
+# Generated results/outputs
+**/results/
+**/outputs/
