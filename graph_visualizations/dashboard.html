@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DroidAgent Analysis Dashboard</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            background: linear-gradient(90deg, #4ECDC4, #3498DB, #9B59B6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .header p { color: #95A5A6; margin-top: 10px; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 20px;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+        .card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        .card h2 {
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .card h2 .icon { font-size: 1.5em; }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .stat {
+            background: rgba(255,255,255,0.08);
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .stat-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #4ECDC4;
+        }
+        .stat-label {
+            font-size: 0.85em;
+            color: #95A5A6;
+            margin-top: 5px;
+        }
+        .screen-list {
+            max-height: 200px;
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+        .screen-item {
+            display: flex;
+            align-items: center;
+            padding: 8px 12px;
+            margin: 5px 0;
+            background: rgba(255,255,255,0.05);
+            border-radius: 8px;
+            font-size: 0.9em;
+        }
+        .screen-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+        .type-main_activity { background: #FF6B6B; }
+        .type-main_home { background: #4ECDC4; }
+        .type-settings { background: #9B59B6; }
+        .type-detail_view { background: #3498DB; }
+        .type-list_browse { background: #F39C12; }
+        .type-other { background: #95A5A6; }
+        .complexity-bar {
+            display: flex;
+            align-items: center;
+            margin: 8px 0;
+        }
+        .complexity-label {
+            width: 120px;
+            font-size: 0.85em;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .complexity-fill {
+            height: 20px;
+            border-radius: 4px;
+            margin-left: 10px;
+            min-width: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 8px;
+            font-size: 0.75em;
+            font-weight: bold;
+        }
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            font-size: 0.8em;
+            color: #95A5A6;
+        }
+        .legend-item .screen-dot { margin-right: 5px; }
+        .summary-card {
+            grid-column: span 2;
+            background: linear-gradient(135deg, rgba(78,205,196,0.2), rgba(52,152,219,0.2));
+        }
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+        }
+        @media (max-width: 900px) {
+            .grid { grid-template-columns: 1fr; }
+            .summary-card { grid-column: span 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🤖 DroidAgent Analysis Dashboard</h1>
+        <p>Navigation Graphs and Control Flow Analysis for Android Apps</p>
+        <p style="font-size: 0.9em; margin-top: 5px;">Generated: 2025-12-10 19:52</p>
+    </div>
+    
+    <div class="grid">
+
+        <div class="card summary-card">
+            <h2><span class="icon">📊</span> Overall Summary</h2>
+            <div class="summary-grid">
+                <div class="stat">
+                    <div class="stat-value">6</div>
+                    <div class="stat-label">Apps Analyzed</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">114</div>
+                    <div class="stat-label">Total Screens</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">57.0</div>
+                    <div class="stat-label">Avg Complexity</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">91</div>
+                    <div class="stat-label">UI Components</div>
+                </div>
+            </div>
+        </div>
+    
+        <div class="card">
+            <h2><span class="icon">📱</span> Firefox</h2>
+            <div class="stats-grid">
+                <div class="stat">
+                    <div class="stat-value">18</div>
+                    <div class="stat-label">Screens</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">76.3</div>
+                    <div class="stat-label">Avg Complexity</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">18</div>
+                    <div class="stat-label">UI Components</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">25</div>
+                    <div class="stat-label">High Complexity</div>
+                </div>
+            </div>
+            
+            <h3 style="font-size:1em; margin-bottom:10px; color:#4ECDC4;">📍 Navigation Graph</h3>
+            <div class="screen-list">
+                
+                <div class="screen-item">
+                    <div class="screen-dot type-main_home"></div>
+                    HomeActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-list_browse"></div>
+                    ExternalAppBrowserActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-main_activity"></div>
+                    AuthIntentReceiverActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-settings"></div>
+                    AuthCustomTabActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-other"></div>
+                    QrScanActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-other"></div>
+                    AutofillUnlockActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-other"></div>
+                    GoogleApiActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-other"></div>
+                    StartupCrashActivity
+                </div>
+            <div class="screen-item" style="color:#95A5A6">...and 10 more</div>
+            </div>
+            
+            <h3 style="font-size:1em; margin:15px 0 10px; color:#4ECDC4;">⚙️ Top Methods</h3>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">createAccessibi</div>
+                    <div class="complexity-fill" style="width:100.0%; background:#3498DB;">221</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">setup</div>
+                    <div class="complexity-fill" style="width:98.19004524886877%; background:#95A5A6;">217</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">performAction</div>
+                    <div class="complexity-fill" style="width:94.11764705882352%; background:#3498DB;">208</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">layout</div>
+                    <div class="complexity-fill" style="width:84.16289592760181%; background:#95A5A6;">186</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">decode</div>
+                    <div class="complexity-fill" style="width:78.28054298642535%; background:#95A5A6;">173</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">applyChainConst</div>
+                    <div class="complexity-fill" style="width:73.30316742081448%; background:#95A5A6;">162</div>
+                </div>
+            
+            
+            <div class="legend">
+                <div class="legend-item"><div class="screen-dot type-main_activity"></div> Main</div>
+                <div class="legend-item"><div class="screen-dot type-main_home"></div> Home</div>
+                <div class="legend-item"><div class="screen-dot type-settings"></div> Settings</div>
+                <div class="legend-item"><div class="screen-dot type-detail_view"></div> Detail</div>
+                <div class="legend-item"><div class="screen-dot type-list_browse"></div> List</div>
+                <div class="legend-item"><div class="screen-dot type-other"></div> Other</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2><span class="icon">📱</span> Clock</h2>
+            <div class="stats-grid">
+                <div class="stat">
+                    <div class="stat-value">22</div>
+                    <div class="stat-label">Screens</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">110.3</div>
+                    <div class="stat-label">Avg Complexity</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">18</div>
+                    <div class="stat-label">UI Components</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">27</div>
+                    <div class="stat-label">High Complexity</div>
+                </div>
+            </div>
+            
+            <h3 style="font-size:1em; margin-bottom:10px; color:#4ECDC4;">📍 Navigation Graph</h3>
+            <div class="screen-list">
+                
+                <div class="screen-item">
+                    <div class="screen-dot type-main_home"></div>
+                    MainActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-settings"></div>
+                    SettingsActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-other"></div>
+                    SplashActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-other"></div>
+                    AboutActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-detail_view"></div>
+                    ReminderActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-other"></div>
+                    FAQActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-other"></div>
+                    GoogleApiActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-other"></div>
+                    LicenseActivity
+                </div>
+            <div class="screen-item" style="color:#95A5A6">...and 14 more</div>
+            </div>
+            
+            <h3 style="font-size:1em; margin:15px 0 10px; color:#4ECDC4;">⚙️ Top Methods</h3>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">v0</div>
+                    <div class="complexity-fill" style="width:100.0%; background:#95A5A6;">477</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">i</div>
+                    <div class="complexity-fill" style="width:84.90566037735849%; background:#95A5A6;">405</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">h</div>
+                    <div class="complexity-fill" style="width:65.61844863731656%; background:#95A5A6;">313</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">B</div>
+                    <div class="complexity-fill" style="width:61.0062893081761%; background:#95A5A6;">291</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">a</div>
+                    <div class="complexity-fill" style="width:55.9748427672956%; background:#95A5A6;">267</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label"><init></div>
+                    <div class="complexity-fill" style="width:50.314465408805034%; background:#95A5A6;">240</div>
+                </div>
+            
+            
+            <div class="legend">
+                <div class="legend-item"><div class="screen-dot type-main_activity"></div> Main</div>
+                <div class="legend-item"><div class="screen-dot type-main_home"></div> Home</div>
+                <div class="legend-item"><div class="screen-dot type-settings"></div> Settings</div>
+                <div class="legend-item"><div class="screen-dot type-detail_view"></div> Detail</div>
+                <div class="legend-item"><div class="screen-dot type-list_browse"></div> List</div>
+                <div class="legend-item"><div class="screen-dot type-other"></div> Other</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2><span class="icon">📱</span> Camera</h2>
+            <div class="stats-grid">
+                <div class="stat">
+                    <div class="stat-value">5</div>
+                    <div class="stat-label">Screens</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">14.5</div>
+                    <div class="stat-label">Avg Complexity</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">24</div>
+                    <div class="stat-label">UI Components</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">25</div>
+                    <div class="stat-label">High Complexity</div>
+                </div>
+            </div>
+            
+            <h3 style="font-size:1em; margin-bottom:10px; color:#4ECDC4;">📍 Navigation Graph</h3>
+            <div class="screen-list">
+                
+                <div class="screen-item">
+                    <div class="screen-dot type-main_home"></div>
+                    CameraActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-main_home"></div>
+                    SecureCameraActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-settings"></div>
+                    CameraSettingsActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-detail_view"></div>
+                    CaptureActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-other"></div>
+                    PermissionsActivity
+                </div>
+            
+            </div>
+            
+            <h3 style="font-size:1em; margin:15px 0 10px; color:#4ECDC4;">⚙️ Top Methods</h3>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">colorInscribedD</div>
+                    <div class="complexity-fill" style="width:100.0%; background:#95A5A6;">48</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">handleMessage</div>
+                    <div class="complexity-fill" style="width:85.41666666666666%; background:#95A5A6;">41</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">moveToExpectedS</div>
+                    <div class="complexity-fill" style="width:83.33333333333334%; background:#95A5A6;">40</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">handleMessage</div>
+                    <div class="complexity-fill" style="width:75.0%; background:#95A5A6;">36</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">setLocalizedTex</div>
+                    <div class="complexity-fill" style="width:72.91666666666666%; background:#95A5A6;">35</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">parse</div>
+                    <div class="complexity-fill" style="width:66.66666666666666%; background:#95A5A6;">32</div>
+                </div>
+            
+            
+            <div class="legend">
+                <div class="legend-item"><div class="screen-dot type-main_activity"></div> Main</div>
+                <div class="legend-item"><div class="screen-dot type-main_home"></div> Home</div>
+                <div class="legend-item"><div class="screen-dot type-settings"></div> Settings</div>
+                <div class="legend-item"><div class="screen-dot type-detail_view"></div> Detail</div>
+                <div class="legend-item"><div class="screen-dot type-list_browse"></div> List</div>
+                <div class="legend-item"><div class="screen-dot type-other"></div> Other</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2><span class="icon">📱</span> Musicplayer</h2>
+            <div class="stats-grid">
+                <div class="stat">
+                    <div class="stat-value">8</div>
+                    <div class="stat-label">Screens</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">39.6</div>
+                    <div class="stat-label">Avg Complexity</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">4</div>
+                    <div class="stat-label">UI Components</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">25</div>
+                    <div class="stat-label">High Complexity</div>
+                </div>
+            </div>
+            
+            <h3 style="font-size:1em; margin-bottom:10px; color:#4ECDC4;">📍 Navigation Graph</h3>
+            <div class="screen-list">
+                
+                <div class="screen-item">
+                    <div class="screen-dot type-main_home"></div>
+                    MainActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-other"></div>
+                    SplashActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-detail_view"></div>
+                    ScannerActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-detail_view"></div>
+                    PlaybackActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-detail_view"></div>
+                    PlaylistActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-list_browse"></div>
+                    OnePlayListActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-list_browse"></div>
+                    SearchableActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-detail_view"></div>
+                    DriverModeActivity
+                </div>
+            
+            </div>
+            
+            <h3 style="font-size:1em; margin:15px 0 10px; color:#4ECDC4;">⚙️ Top Methods</h3>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">applyConstraint</div>
+                    <div class="complexity-fill" style="width:100.0%; background:#95A5A6;">127</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">applyChainConst</div>
+                    <div class="complexity-fill" style="width:94.48818897637796%; background:#95A5A6;">120</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">populateAccessi</div>
+                    <div class="complexity-fill" style="width:91.33858267716536%; background:#3498DB;">116</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">toPathNodes</div>
+                    <div class="complexity-fill" style="width:88.9763779527559%; background:#95A5A6;">113</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">update</div>
+                    <div class="complexity-fill" style="width:88.9763779527559%; background:#95A5A6;">113</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">performActionHe</div>
+                    <div class="complexity-fill" style="width:77.16535433070865%; background:#3498DB;">98</div>
+                </div>
+            
+            
+            <div class="legend">
+                <div class="legend-item"><div class="screen-dot type-main_activity"></div> Main</div>
+                <div class="legend-item"><div class="screen-dot type-main_home"></div> Home</div>
+                <div class="legend-item"><div class="screen-dot type-settings"></div> Settings</div>
+                <div class="legend-item"><div class="screen-dot type-detail_view"></div> Detail</div>
+                <div class="legend-item"><div class="screen-dot type-list_browse"></div> List</div>
+                <div class="legend-item"><div class="screen-dot type-other"></div> Other</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2><span class="icon">📱</span> Voice</h2>
+            <div class="stats-grid">
+                <div class="stat">
+                    <div class="stat-value">57</div>
+                    <div class="stat-label">Screens</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">51.3</div>
+                    <div class="stat-label">Avg Complexity</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">26</div>
+                    <div class="stat-label">UI Components</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">29</div>
+                    <div class="stat-label">High Complexity</div>
+                </div>
+            </div>
+            
+            <h3 style="font-size:1em; margin-bottom:10px; color:#4ECDC4;">📍 Navigation Graph</h3>
+            <div class="screen-list">
+                
+                <div class="screen-item">
+                    <div class="screen-dot type-main_activity"></div>
+                    EasyVoiceRecorderActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-settings"></div>
+                    SettingsActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-main_activity"></div>
+                    PluginEditActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-main_activity"></div>
+                    EditRecordingActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-list_browse"></div>
+                    BrowserTabActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-list_browse"></div>
+                    AppLovinWebViewActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-detail_view"></div>
+                    MaxDebuggerActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-list_browse"></div>
+                    SearchActivity
+                </div>
+            <div class="screen-item" style="color:#95A5A6">...and 49 more</div>
+            </div>
+            
+            <h3 style="font-size:1em; margin:15px 0 10px; color:#4ECDC4;">⚙️ Top Methods</h3>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">e</div>
+                    <div class="complexity-fill" style="width:100.0%; background:#95A5A6;">213</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">a</div>
+                    <div class="complexity-fill" style="width:76.05633802816901%; background:#95A5A6;">162</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">b</div>
+                    <div class="complexity-fill" style="width:73.70892018779342%; background:#95A5A6;">157</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">d</div>
+                    <div class="complexity-fill" style="width:69.48356807511738%; background:#95A5A6;">148</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">k</div>
+                    <div class="complexity-fill" style="width:68.54460093896714%; background:#95A5A6;">146</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">onMeasure</div>
+                    <div class="complexity-fill" style="width:64.31924882629107%; background:#95A5A6;">137</div>
+                </div>
+            
+            
+            <div class="legend">
+                <div class="legend-item"><div class="screen-dot type-main_activity"></div> Main</div>
+                <div class="legend-item"><div class="screen-dot type-main_home"></div> Home</div>
+                <div class="legend-item"><div class="screen-dot type-settings"></div> Settings</div>
+                <div class="legend-item"><div class="screen-dot type-detail_view"></div> Detail</div>
+                <div class="legend-item"><div class="screen-dot type-list_browse"></div> List</div>
+                <div class="legend-item"><div class="screen-dot type-other"></div> Other</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2><span class="icon">📱</span> Notes</h2>
+            <div class="stats-grid">
+                <div class="stat">
+                    <div class="stat-value">4</div>
+                    <div class="stat-label">Screens</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">50.1</div>
+                    <div class="stat-label">Avg Complexity</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">1</div>
+                    <div class="stat-label">UI Components</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">25</div>
+                    <div class="stat-label">High Complexity</div>
+                </div>
+            </div>
+            
+            <h3 style="font-size:1em; margin-bottom:10px; color:#4ECDC4;">📍 Navigation Graph</h3>
+            <div class="screen-list">
+                
+                <div class="screen-item">
+                    <div class="screen-dot type-main_home"></div>
+                    MainActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-detail_view"></div>
+                    NoteEditActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-settings"></div>
+                    SettingsActivity
+                </div>
+            
+                <div class="screen-item">
+                    <div class="screen-dot type-list_browse"></div>
+                    SearchActivity
+                </div>
+            
+            </div>
+            
+            <h3 style="font-size:1em; margin:15px 0 10px; color:#4ECDC4;">⚙️ Top Methods</h3>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">ab</div>
+                    <div class="complexity-fill" style="width:100.0%; background:#95A5A6;">451</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">i</div>
+                    <div class="complexity-fill" style="width:34.368070953436806%; background:#95A5A6;">155</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">a</div>
+                    <div class="complexity-fill" style="width:28.60310421286031%; background:#95A5A6;">129</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">a</div>
+                    <div class="complexity-fill" style="width:27.27272727272727%; background:#95A5A6;">123</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">g</div>
+                    <div class="complexity-fill" style="width:26.82926829268293%; background:#95A5A6;">121</div>
+                </div>
+            
+                <div class="complexity-bar">
+                    <div class="complexity-label">a</div>
+                    <div class="complexity-fill" style="width:24.168514412416854%; background:#95A5A6;">109</div>
+                </div>
+            
+            
+            <div class="legend">
+                <div class="legend-item"><div class="screen-dot type-main_activity"></div> Main</div>
+                <div class="legend-item"><div class="screen-dot type-main_home"></div> Home</div>
+                <div class="legend-item"><div class="screen-dot type-settings"></div> Settings</div>
+                <div class="legend-item"><div class="screen-dot type-detail_view"></div> Detail</div>
+                <div class="legend-item"><div class="screen-dot type-list_browse"></div> List</div>
+                <div class="legend-item"><div class="screen-dot type-other"></div> Other</div>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>

@@ -1,0 +1,3088 @@
+================================================================================
+APP DESCRIPTIONS - FETCHED FROM F-DROID
+================================================================================
+Generated: 2025-11-09 00:28:55
+Total apps: 17
+================================================================================
+
+
+================================================================================
+APP: andTalk
+================================================================================
+
+Package Name: com.nextcloud.talk2
+APK File: andTalk.apk
+
+Status: FOUND ON F-DROID
+--------------------------------------------------------------------------------
+Full F-Droid Metadata (YAML):
+--------------------------------------------------------------------------------
+Categories:
+- Connectivity
+- Internet
+- Messaging
+- Voice & Video Chat
+License: GPL-3.0-only
+AuthorName: Nextcloud GmbH
+WebSite: https://nextcloud.com/talk/
+SourceCode: https://github.com/nextcloud/talk-android
+IssueTracker: https://github.com/nextcloud/talk-android/issues
+Translation: https://www.transifex.com/nextcloud/public/
+Changelog: https://github.com/nextcloud/talk-android/releases
+Donate: https://nextcloud.com/include/
+AutoName: Talk
+RepoType: git
+Repo: https://github.com/nextcloud/talk-android.git
+Builds:
+- versionName: 1.1.0
+  versionCode: 30
+  commit: v1.1.0
+  subdir: app
+  gradle:
+  - generic
+- versionName: 1.1.1
+  versionCode: 31
+  commit: v1.1.1
+  subdir: app
+  gradle:
+  - generic
+- versionName: 1.1.3
+  versionCode: 33
+  commit: v1.1.3
+  subdir: app
+  gradle:
+  - generic
+- versionName: 1.2.0
+  versionCode: 34
+  commit: v1.2.0beta1
+  subdir: app
+  gradle:
+  - generic
+- versionName: 1.2.0beta2
+  versionCode: 35
+  commit: v1.2.0beta2
+  subdir: app
+  gradle:
+  - generic
+- versionName: 1.2.0beta3
+  versionCode: 36
+  commit: v1.2.0beta3
+  subdir: app
+  gradle:
+  - generic
+- versionName: 2.0.0
+  versionCode: 39
+  commit: v2.0.0
+  subdir: app
+  gradle:
+  - generic
+- versionName: 2.0.1
+  versionCode: 42
+  commit: v2.0.1
+  subdir: app
+  gradle:
+  - generic
+- versionName: 2.1.0beta1
+  versionCode: 44
+  commit: v2.1.0beta1
+  subdir: app
+  gradle:
+  - generic
+- versionName: 2.1.0beta2
+  versionCode: 45
+  commit: v2.1.0beta2
+  subdir: app
+  gradle:
+  - generic
+- versionName: 2.1.0beta3
+  versionCode: 46
+  commit: v2.1.0beta3
+  subdir: app
+  gradle:
+  - generic
+- versionName: 2.1.2
+  versionCode: 51
+  commit: v2.1.2
+  subdir: app
+  gradle:
+  - generic
+- versionName: 3.0.0beta3
+  versionCode: 54
+  commit: v3.0.0beta3
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+- versionName: 3.0.0beta8
+  versionCode: 59
+  commit: v3.0.0beta8
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.0.0beta10
+  versionCode: 61
+  commit: v3.0.0beta10
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.0.0
+  versionCode: 62
+  commit: v3.0.0
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.0.1
+  versionCode: 63
+  commit: 558b56518f25c39016c220a098805199bcdae2cd
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.1.0beta3
+  versionCode: 66
+  commit: v3.1.0beta3
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.1.0beta6
+  versionCode: 69
+  commit: v3.1.0beta6
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.1.0
+  versionCode: 70
+  commit: v3.1.0
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.1.1
+  versionCode: 71
+  commit: v3.1.1
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.1.2
+  versionCode: 72
+  commit: v3.1.2
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.1.3
+  versionCode: 73
+  commit: v3.1.3
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.2.0beta1
+  versionCode: 74
+  commit: v3.2.0beta1
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.2.0beta4
+  versionCode: 77
+  commit: v3.2.0beta4
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.2.0
+  versionCode: 79
+  commit: v3.2.0
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.2.1
+  versionCode: 80
+  commit: v3.2.1
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.2.3
+  versionCode: 82
+  commit: v3.2.3
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.2.5
+  versionCode: 84
+  commit: v3.2.5
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.2.6
+  versionCode: 85
+  commit: v3.2.6
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 3.2.7
+  versionCode: 86
+  commit: v3.2.7
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 7.0.5
+  versionCode: 119
+  commit: v7.0.5
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 7.0.7
+  versionCode: 121
+  commit: v7.0.7
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 7.0.8
+  versionCode: 122
+  commit: v7.0.8
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 8.0.0
+  versionCode: 127
+  commit: v8.0.0
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 8.0.1
+  versionCode: 128
+  commit: v8.0.1
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 8.0.2
+  versionCode: 129
+  commit: v8.0.2
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 8.0.3
+  versionCode: 130
+  commit: v8.0.3
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 8.0.6
+  versionCode: 133
+  commit: v8.0.6
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 8.0.8
+  versionCode: 135
+  commit: v8.0.8
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 8.0.9
+  versionCode: 136
+  commit: v8.0.9
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 8.0.10
+  versionCode: 137
+  commit: v8.0.10
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 8.1.0
+  versionCode: 80010090
+  commit: v8.1.0
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 8.2.0
+  versionCode: 80020090
+  commit: v8.2.0
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 11.1.2
+  versionCode: 120000005
+  commit: v11.1.2
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 12.1.2
+  versionCode: 120010290
+  commit: 55ffd210d100fb8036b8c11a0d5077a695f21a61
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 12.2.0
+  versionCode: 120020090
+  commit: 28594cf18d58e32cb39bc09cdc6e148de5b8c55f
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 12.2.0
+  versionCode: 120020091
+  commit: f8ce30c6152d1876872a7060c658dce972ca3c34
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 12.2.1
+  versionCode: 120020190
+  commit: 1f11271074f7bc2624737b2cee0c996bcca928fe
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 12.3.0
+  versionCode: 120030090
+  commit: f2a76060b911765d4fd168a95aa8b1175e6985e2
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 12.4.0
+  versionCode: 120040090
+  commit: f6d00136a9f2649a9fc0a25acb07c6e0982a9bed
+  subdir: app
+  gradle:
+  - generic
+  rm:
+  - app/gplay.gradle
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 13.0.0
+  versionCode: 130000090
+  commit: c107f680ed15100297e5b18c8aa3d67ec59e6fe6
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 17.0.0
+  versionCode: 170000090
+  commit: 920e441960fb103e040a5d1ae2da1626ed5b8b83
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 17.0.1
+  versionCode: 170000190
+  commit: e3fd71d899f3222a18facf7153ccc6c347bf71c5
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 17.0.2
+  versionCode: 170000290
+  commit: de1bd9b92afba81ca3aa8b9b104a998d4a6b8ba7
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 17.1.0
+  versionCode: 170100090
+  commit: 15e1e9172f8e909f4e218d550d7d213674837b51
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 17.1.2
+  versionCode: 170100290
+  commit: 27943e2d5a9f5be148e8e4dee3034f0e77fc7e8b
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 17.1.3
+  versionCode: 170100390
+  commit: c85044b18616c7b6375263397d62eb80f8624fef
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 18.0.0
+  versionCode: 180000090
+  commit: ec0bebf0d0403979915969b943512ce860a41cf6
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 18.0.1
+  versionCode: 180000190
+  commit: 821ca789b1f95d414ef31f121a1849e511150322
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 18.1.0
+  versionCode: 180010090
+  commit: 4a9208eefcaaf1ffa1ff3a8640aec9af73ba2ab3
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 19.0.0
+  versionCode: 190000090
+  commit: f7acf59d21c5bf099bd3ca9cf5d681b77d14af0a
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 19.0.1
+  versionCode: 190000190
+  commit: c9f23f921775d14248914d21d9f5f77118bdebed
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 20.0.0
+  versionCode: 200000090
+  commit: d75fe681cd10391ea0c8cde727e5a8b88e477431
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 20.0.1
+  versionCode: 200000190
+  commit: d2128179043d5a2c6c7aa463ab04ae286e0b4eeb
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 20.0.2
+  versionCode: 200000290
+  commit: d0ecffff0f3e1a0d97244f3d9a1990da48a97178
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 20.0.4
+  versionCode: 200000490
+  commit: 47433ea752472ebccb695a06c08866e5211b2443
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 20.0.5
+  versionCode: 200000590
+  commit: 0ff4adbadd4cd8cc80977a91456c50faa7813d31
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 20.0.6
+  versionCode: 200000690
+  commit: 7f07b3e7cde152efae802e58e110a5a12032243f
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 20.1.0
+  versionCode: 200010090
+  commit: f383370f79ea2eafe5fc39321c9fff9801ea2f21
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 20.1.1
+  versionCode: 200010190
+  commit: 7c3b01ef0554e16d6b06192c560db38d94cc026d
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 21.0.0
+  versionCode: 210000090
+  commit: faab93eba03a6e803c3a071b83321312da6b3649
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 21.0.1
+  versionCode: 210000190
+  commit: da338c08f01739a6f3723787f6457740dcb01f8f
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 21.1.0
+  versionCode: 210010090
+  commit: f59e2d5478125862101c3470e4cb1c7271e3498f
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 21.1.1
+  versionCode: 210010190
+  commit: 36a083fe520d57c78f17b02f075cedc52ed0ddbd
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 21.1.2
+  versionCode: 210010290
+  commit: fae5c7188d275c4203667f0bf0164d5b97e80a59
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 21.1.3
+  versionCode: 210010390
+  commit: c599fc95547a6ac0f03c0601fac7a858bbc88c25
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 21.2.0
+  versionCode: 210020090
+  commit: 2d35b8ea72641ac4c237f77838b1b924578cb8f5
+  subdir: app
+  gradle:
+  - generic
+  prebuild: sed -i -e '/work-firebase/d' build.gradle
+- versionName: 22.0.0
+  versionCode: 220000090
+  commit: cdf130449c97971ae330b809005d5425f30406a8
+  subdir: app
+  gradle:
+  - generic
+  prebuild:
+  - sed -i -e '/work-firebase/d' build.gradle
+  - sed -i -e 's/8.13.0/8.11.1/' ../build.gradle
+- versionName: 22.0.1
+  versionCode: 220000190
+  commit: 38514fea16d2ea41372e29c14e9889eb4cffc65f
+  subdir: app
+  gradle:
+  - generic
+  prebuild:
+  - sed -i -e '/work-firebase/d' build.gradle
+  - sed -i -e 's/8.13.0/8.11.1/' ../build.gradle
+- versionName: 22.0.2
+  versionCode: 220000290
+  commit: 42e77832ccbad2aa2e7f1777d2612b303823afa2
+  subdir: app
+  gradle:
+  - generic
+  prebuild:
+  - sed -i -e '/work-firebase/d' build.gradle
+  - sed -i -e 's/8.13.0/8.11.1/' ../build.gradle
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[0-9]+\.[0-9]+\.[0-9]+$
+CurrentVersion: 22.0.2
+CurrentVersionCode: 220000290
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called andTalk
+
+
+
+================================================================================
+APP: andTest
+================================================================================
+
+Package Name: com.nextcloud.talk2.test
+APK File: andTest.apk
+
+Status: ❌ NOT FOUND ON F-DROID
+--------------------------------------------------------------------------------
+No metadata found for this package name.
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called andTest
+
+
+
+================================================================================
+APP: ankidroid
+================================================================================
+
+Package Name: com.ichi2.anki
+APK File: ankidroid.apk
+
+Status: ✅ FOUND ON F-DROID
+--------------------------------------------------------------------------------
+Full F-Droid Metadata (YAML):
+--------------------------------------------------------------------------------
+Categories:
+- Science & Education
+License: AGPL-3.0-or-later
+AuthorName: AnkiDroid Open Source Team
+AuthorEmail: public-forum@ankidroid.org
+WebSite: https://ankidroid.org/docs/help.html
+SourceCode: https://github.com/ankidroid/Anki-Android
+IssueTracker: https://github.com/ankidroid/Anki-Android/issues
+Translation: http://crowdin.net/project/ankidroid
+Changelog: https://ankidroid.org/docs/changelog.html
+OpenCollective: ankidroid
+AutoName: AnkiDroid
+RepoType: git
+Repo: https://github.com/ankidroid/Anki-Android.git
+Builds:
+- versionName: '0.7'
+  versionCode: 21
+  commit: v0.7
+- versionName: '1.1'
+  versionCode: 25
+  commit: v1.1
+  forcevercode: true
+  prebuild: sed -i -e "/key\.alias.*/d" -e "/key\.store.*/d" *.properties
+- versionName: '2.0'
+  versionCode: 30
+  commit: 4e4bafed59
+  prebuild: sed -i -e "/key\.alias.*/d" -e "/key\.store.*/d" *.properties
+- versionName: 2.0.1
+  versionCode: 32
+  commit: v2.0.1
+  prebuild: sed -i -e "/^key\./d" *.properties
+- versionName: 2.0.2
+  versionCode: 40
+  commit: v2.0.2
+- versionName: 2.0.3
+  versionCode: 43
+  commit: v2.0.3
+- versionName: 2.0.4beta1
+  versionCode: 20004201
+  commit: v2.0.4beta1
+- versionName: 2.1alpha5
+  versionCode: 20100105
+  commit: v2.1alpha5
+- versionName: 2.1alpha6
+  versionCode: 20100106
+  commit: v2.1alpha6
+- versionName: 2.1alpha7
+  versionCode: 20100107
+  commit: v2.1alpha7
+- versionName: 2.1alpha11
+  versionCode: 20100111
+  commit: v2.1alpha11
+- versionName: 2.1alpha13
+  versionCode: 20100113
+  commit: v2.1alpha13
+- versionName: 2.1beta2
+  versionCode: 20100202
+  commit: v2.1beta2
+- versionName: 2.1beta3
+  versionCode: 20100203
+  commit: v2.1beta3
+- versionName: 2.1beta6
+  versionCode: 20100206
+  commit: v2.1beta6
+- versionName: 2.1beta7
+  versionCode: 20100207
+  commit: v2.1beta7
+- versionName: 2.1beta8
+  versionCode: 20100208
+  commit: v2.1beta8
+- versionName: 2.1beta9
+  versionCode: 20100209
+  commit: v2.1beta9
+- versionName: 2.1beta11
+  versionCode: 20100211
+  commit: v2.1beta11
+- versionName: 2.1beta13
+  versionCode: 20100213
+  commit: v2.1beta13
+- versionName: 2.1beta14
+  versionCode: 20100214
+  commit: v2.1beta14
+- versionName: 2.1beta15
+  versionCode: 20100215
+  commit: v2.1beta15
+- versionName: 2.1beta16
+  versionCode: 20100216
+  commit: v2.1beta16
+- versionName: 2.1.1
+  versionCode: 20101300
+  commit: v2.1.1
+- versionName: 2.1.2
+  versionCode: 20102300
+  commit: v2.1.2
+- versionName: 2.1.3
+  versionCode: 20103300
+  commit: v2.1.3
+- versionName: 2.2alpha1
+  versionCode: 20200101
+  commit: v2.2alpha1
+- versionName: 2.2alpha14
+  versionCode: 20200114
+  commit: v2.2alpha14
+- versionName: 2.2alpha17
+  versionCode: 20200117
+  commit: v2.2alpha17
+- versionName: '2.2'
+  versionCode: 20200300
+  commit: v2.2
+- versionName: 2.2.2
+  versionCode: 20202300
+  commit: v2.2.2
+- versionName: 2.2.3
+  versionCode: 20203300
+  commit: v2.2.3
+- versionName: '2.3'
+  versionCode: 20300300
+  commit: v2.3
+- versionName: 2.3.2
+  versionCode: 20302300
+  commit: 2.3.2
+- versionName: 2.4.2
+  versionCode: 20402300
+  commit: v2.4.2
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.4.3
+  versionCode: 20403300
+  commit: v2.4.3
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: '2.5'
+  versionCode: 20500300
+  commit: v2.5
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.5.1
+  versionCode: 20501300
+  commit: v2.5.1
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.5.2
+  versionCode: 20502300
+  commit: v2.5.2
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.5.4
+  versionCode: 20504301
+  commit: 1926fcc7d86d85cbc068234bc565b9f607b8e45f
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: '2.6'
+  versionCode: 20600300
+  commit: v2.6
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.6.1
+  versionCode: 20601300
+  commit: v2.6.1
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: '2.7'
+  versionCode: 20700300
+  commit: v2.7
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: '2.8'
+  versionCode: 20800300
+  commit: v2.8
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.8.1
+  versionCode: 20801300
+  commit: v2.8.1
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.8.2
+  versionCode: 20802300
+  commit: v2.8.2
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.8.3
+  versionCode: 20803300
+  commit: v2.8.3
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.8.4
+  versionCode: 20804300
+  commit: v2.8.4
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.9.1
+  versionCode: 20901300
+  commit: v2.9.1
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.9.2
+  versionCode: 20902300
+  commit: v2.9.2
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.9.3
+  versionCode: 20903300
+  commit: v2.9.3
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.9.4
+  versionCode: 20904300
+  commit: v2.9.4
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.9.5
+  versionCode: 20905300
+  commit: v2.9.5
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.9.6
+  versionCode: 20906300
+  commit: v2.9.6
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.9.7
+  versionCode: 20907300
+  commit: v2.9.7
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+- versionName: 2.10.2
+  versionCode: 21002300
+  commit: v2.10.2
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+  ndk: r21b
+- versionName: 2.10.3
+  versionCode: 21003300
+  commit: v2.10.3
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+  ndk: r21b
+- versionName: 2.10.4
+  versionCode: 21004300
+  commit: v2.10.4
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  scanignore:
+  - AnkiDroid/src/main/java/com/ichi2/libanki/hooks/ExternalHookLoader.java
+  ndk: r21b
+- versionName: 2.11.1
+  versionCode: 21101300
+  commit: v2.11.1
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  ndk: r21b
+- versionName: 2.11.2
+  versionCode: 21102300
+  commit: v2.11.2
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  ndk: r21b
+- versionName: 2.11.3
+  versionCode: 21103302
+  commit: v2.11.3
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' build.gradle
+  ndk: r21d
+- versionName: 2.12.1
+  versionCode: 21201300
+  commit: v2.12.1
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' -e '/splits\ {/,+30d' build.gradle
+  ndk: r21d
+- versionName: 2.13.0
+  versionCode: 21300300
+  commit: v2.13.0
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' -e '/splits\ {/,+30d' build.gradle
+  ndk: r21d
+- versionName: 2.13.1
+  versionCode: 21300301
+  commit: v2.13.1
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' -e '/splits\ {/,+30d' build.gradle
+  ndk: r21d
+- versionName: 2.13.2
+  versionCode: 21300302
+  commit: v2.13.2
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' -e '/splits\ {/,+30d' build.gradle
+  ndk: r21d
+- versionName: 2.13.3
+  versionCode: 21300303
+  commit: v2.13.3
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' -e '/splits\ {/,+30d' build.gradle
+  ndk: r21d
+- versionName: 2.13.4
+  versionCode: 21300304
+  commit: v2.13.4
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' -e '/splits\ {/,+30d' build.gradle
+  ndk: r21d
+- versionName: 2.13.5
+  versionCode: 21300305
+  commit: v2.13.5
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' -e '/splits\ {/,+30d' build.gradle
+  ndk: r21d
+- versionName: 2.14.0
+  versionCode: 21400300
+  commit: v2.14.0
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' -e '/splits\ {/,+30d' build.gradle
+  ndk: r21d
+- versionName: 2.14.1
+  versionCode: 21401300
+  commit: v2.14.1
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' -e '/splits\ {/,+30d' build.gradle
+  ndk: r21d
+- versionName: 2.14.2
+  versionCode: 21402300
+  commit: v2.14.2
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' -e '/splits\ {/,+30d' build.gradle
+  ndk: r21d
+- versionName: 2.14.3
+  versionCode: 21403300
+  commit: v2.14.3
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' -e '/splits\ {/,+30d' build.gradle
+  ndk: r21d
+- versionName: 2.14.5
+  versionCode: 21405300
+  commit: v2.14.5
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' -e '/splits\ {/,+30d' build.gradle
+  ndk: r21d
+- versionName: 2.14.6
+  versionCode: 21406300
+  commit: v2.14.6
+  subdir: AnkiDroid
+  gradle:
+  - true
+  rm:
+  - tools
+  - docs
+  prebuild: sed -i -e 's/21.1.6352462/21.3.6528147/' -e '/splits\ {/,+30d' build.gradle
+  ndk: r21d
+- versionName: 2.15.2
+  versionCode: 21502300
+  commit: v2.15.2
+  subdir: AnkiDroid
+  gradle:
+  - play
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e 's/22.0.7026061/22.1.7171670/' -e '/splits {/,/^    }/d' -e '/applicationVariants.all/,/^    }/d'
+    build.gradle
+  - sed -i -e '/publishing/,/^}/d' -e '/publish/d' ../api/build.gradle
+  - sed -i -e '/Temporary/,/End temporary/d' ../build.gradle
+  ndk: r22b
+- versionName: 2.15.4
+  versionCode: 21504300
+  commit: v2.15.4
+  subdir: AnkiDroid
+  gradle:
+  - play
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e 's/22.0.7026061/22.1.7171670/' -e '/splits {/,/^    }/d' -e '/applicationVariants.all/,/^    }/d'
+    build.gradle
+  - sed -i -e '/publishing/,/^}/d' -e '/publish/d' ../api/build.gradle
+  - sed -i -e '/Temporary/,/End temporary/d' ../build.gradle
+  ndk: r22b
+- versionName: 2.15.5
+  versionCode: 21505300
+  commit: 1493d0cca4072b7cacdaed425ca96ed16a4ac336
+  subdir: AnkiDroid
+  gradle:
+  - play
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e 's/22.0.7026061/22.1.7171670/' -e '/splits {/,/^    }/d' -e '/applicationVariants.all/,/^    }/d'
+    build.gradle
+  - sed -i -e '/publishing/,/^}/d' -e '/publish/d' ../api/build.gradle
+  - sed -i -e '/Temporary/,/End temporary/d' ../build.gradle
+  ndk: r22b
+- versionName: 2.15.6
+  versionCode: 21506300
+  commit: 58c5bd15e897bfb32a2badc80018729b0a7238d6
+  subdir: AnkiDroid
+  gradle:
+  - play
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e 's/22.0.7026061/22.1.7171670/' -e '/splits {/,/^    }/d' -e '/applicationVariants.all/,/^    }/d'
+    build.gradle
+  - sed -i -e '/publishing/,/^}/d' -e '/publish/d' ../api/build.gradle
+  - sed -i -e '/Temporary/,/End temporary/d' ../build.gradle
+  ndk: r22b
+- versionName: 2.16.2
+  versionCode: 21602300
+  commit: 13c103ea74337be0792e8344c62a7f0adb03aee8
+  subdir: AnkiDroid
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - play
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e 's/22.0.7026061/22.1.7171670/' -e '/splits {/,/^    }/d' -e '/applicationVariants.all/,/^    }/d'
+    build.gradle
+  - sed -i -e '/publishing/,/^}/d' -e '/publish/d' ../api/build.gradle
+  - sed -i -e '/Temporary/,/End temporary/d' ../build.gradle
+  ndk: r22b
+- versionName: 2.16.3
+  versionCode: 21603300
+  commit: 43094e4937b4b039aac7441f0d6a7066faee872c
+  subdir: AnkiDroid
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - play
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e 's/22.0.7026061/22.1.7171670/' -e '/splits {/,/^    }/d' -e '/applicationVariants.all/,/^    }/d'
+    build.gradle
+  - sed -i -e '/publishing/,/^}/d' -e '/publish/d' ../api/build.gradle
+  - sed -i -e '/Temporary/,/End temporary/d' ../build.gradle
+  ndk: r22b
+- versionName: 2.16.4
+  versionCode: 21604300
+  commit: 67fd45a351c44c46c844aa35a402b98a2a487f68
+  subdir: AnkiDroid
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e 's/22.0.7026061/22.1.7171670/' -e '/splits {/,/^    }/d' -e '/applicationVariants.all/,/^    }/d'
+    build.gradle
+  - sed -i -e '/publishing/,/^}/d' -e '/publish/d' ../api/build.gradle
+  - sed -i -e '/Temporary/,/End temporary/d' ../build.gradle
+  ndk: r22b
+- versionName: 2.16.5
+  versionCode: 21605300
+  commit: 953b9bd879269910ee962b520da9705336d8bc2d
+  subdir: AnkiDroid
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e 's/22.0.7026061/22.1.7171670/' -e '/splits {/,/^    }/d' -e '/applicationVariants.all/,/^    }/d'
+    build.gradle
+  - sed -i -e '/publishing/,/^}/d' -e '/publish/d' ../api/build.gradle
+  - sed -i -e '/Temporary/,/End temporary/d' ../build.gradle
+  ndk: r22b
+- versionName: 2.17.0
+  versionCode: 21700300
+  commit: af526585a5270c75db3f6b892d00035ad1ab17e0
+  subdir: AnkiDroid
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.17.1
+  versionCode: 21701300
+  commit: dd2f3762fb214f9dd51162b215974b23cc809713
+  subdir: AnkiDroid
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.17.4
+  versionCode: 21704300
+  commit: 103ccb54f833e7a78df8e0c4098a63e8daeacd51
+  subdir: AnkiDroid
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.17.5
+  versionCode: 21705300
+  commit: 1c1aa94ec466f37d33fd2f75020d9f9021ac811e
+  subdir: AnkiDroid
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.17.6
+  versionCode: 21706300
+  commit: 568538896be943818ca793dd2635822265712def
+  subdir: AnkiDroid
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.18.0
+  versionCode: 21800300
+  commit: 464cf290cc77c3f2c562cb03b408b78a13be261b
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.18.1
+  versionCode: 21801300
+  commit: 5d13819ba811c6baea34dc747fce0568c755f31a
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.18.2
+  versionCode: 21802300
+  commit: f624ca684f2bee10203c67ed4f801aa4c5423b95
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.18.3
+  versionCode: 21803300
+  commit: e74513bdd21d521a7939a8b1f781123fb3ee2025
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.18.4
+  versionCode: 21804300
+  commit: f867da96b8304edaebd0361326316bc7514f8cde
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.19.0
+  versionCode: 21900300
+  commit: a1ca725b545c86cfff8145f28d95c4df740c1885
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.19.1
+  versionCode: 21901300
+  commit: 6953d60532ee2762d29b06fd1d76e69203ad8455
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.19.2
+  versionCode: 21902300
+  commit: b073f52783583fd4fd1436d986090ced9006a66b
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.19.3
+  versionCode: 21903300
+  commit: 01863e5f2f4c0df81272f2ed6953464381d53575
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.20.0
+  versionCode: 22000300
+  commit: d41d16a45c00b0bdbd3b13ac988143db5ef8ae90
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.20.1
+  versionCode: 22001300
+  commit: e32a82c33646807ea19623c9c88be38965bc07e6
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.21.0
+  versionCode: 22100300
+  commit: b77bbc46e6284cd973e56321c8fd57c4212402d3
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.21.1
+  versionCode: 22101300
+  commit: 5dcdec8a8891153d8480a8ece2cdc44327cb2ff9
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.22.1
+  versionCode: 22200301
+  commit: fd0bc967db50f15229f879d4cae45da3ce6fc0ba
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+- versionName: 2.22.3
+  versionCode: 22203300
+  commit: 4f2ec681da36b8307a865f05192498b8425adf0f
+  subdir: AnkiDroid
+  gradle:
+  - full
+  rm:
+  - tools
+  - docs
+  prebuild:
+  - sed -i -e '/splits {/,/^    }/d' -e '/applicationVariants/,/^    }/d' build.gradle
+  - sed -i -e '/publishing/,/^    }/d' -e '/publish/d' ../api/build.gradle.kts
+  ndk: r22b
+MaintainerNotes: Uses DexLoader to load custom decks and plugins (?).
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[0-9.]*$
+CurrentVersion: 2.22.3
+CurrentVersionCode: 22203300
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called ankidroid
+
+
+
+================================================================================
+APP: bitbanana
+================================================================================
+
+Package Name: app.michaelwuensch.bitbanana
+APK File: bitbanana.apk
+
+Status: ✅ FOUND ON F-DROID
+--------------------------------------------------------------------------------
+Full F-Droid Metadata (YAML):
+--------------------------------------------------------------------------------
+Categories:
+- Money
+- Wallet
+License: MIT
+AuthorName: Michael Wünsch
+WebSite: https://bitbanana.app/
+SourceCode: https://github.com/michaelWuensch/BitBanana
+IssueTracker: https://github.com/michaelWuensch/BitBanana/issues
+Translation: https://hosted.weblate.org/projects/bitbanana/app-strings/
+Changelog: https://github.com/michaelWuensch/BitBanana/releases
+RepoType: git
+Repo: https://github.com/michaelWuensch/BitBanana
+Binaries: https://github.com/michaelWuensch/BitBanana/releases/download/v%v/bitbanana-%v-release.apk
+Builds:
+- versionName: 0.6.6
+  versionCode: 48
+  commit: d9934dc41c1483d7a0b4338f914d00011baa913a
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-alternatives --auto java
+  gradle:
+  - true
+  binary: https://github.com/michaelWuensch/BitBanana/releases/download/v%v/bitbanana-%v_%c-release.apk
+- versionName: 0.6.7
+  versionCode: 49
+  commit: 89fc863684203d28a50457f6cd8015d58a9547fe
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-alternatives --auto java
+  gradle:
+  - true
+  binary: https://github.com/michaelWuensch/BitBanana/releases/download/v%v/bitbanana-%v_%c-release.apk
+- versionName: 0.7.5
+  versionCode: 56
+  commit: 0a7ccfe5c614f8ae4d4ba1dced0b27ff37e3ab72
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-alternatives --auto java
+  gradle:
+  - true
+  binary: https://github.com/michaelWuensch/BitBanana/releases/download/v%v/bitbanana-%v_%c-release.apk
+- versionName: 0.8.1
+  versionCode: 58
+  commit: 014245f4c86ad33472d235ca996bfa16d420f7eb
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/michaelWuensch/BitBanana/releases/download/v%v/bitbanana-%v_%c-release.apk
+- versionName: 0.8.2
+  versionCode: 59
+  commit: 03109023002b6c47d82ca4ba45770385eaa2851d
+  subdir: app
+  gradle:
+  - true
+- versionName: 0.8.3
+  versionCode: 60
+  commit: 51649b94099c938c9c79d3e534e5a49380877901
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/michaelWuensch/BitBanana/releases/download/v%v/bitbanana-%v_%c-release.apk
+- versionName: 0.8.4
+  versionCode: 61
+  commit: ac8d28e7200decb531ba388a095accda83cad1fe
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/michaelWuensch/BitBanana/releases/download/v%v/bitbanana-%v_%c-release.apk
+- versionName: 0.8.6
+  versionCode: 63
+  commit: ab62125e09b2a72896c758ee43ba3fe4257f5414
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/michaelWuensch/BitBanana/releases/download/v%v/bitbanana-%v_%c-release.apk
+- versionName: 0.8.7
+  versionCode: 64
+  commit: c1b8d78c474c470be4ac383f2e00e35b3b9b8d77
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/michaelWuensch/BitBanana/releases/download/v%v/bitbanana-%v_%c-release.apk
+- versionName: 0.8.8
+  versionCode: 65
+  commit: 0a8a446ebcb63f3ef5bd9c28d6b30ee6e599bf80
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/michaelWuensch/BitBanana/releases/download/v%v/bitbanana-%v_%c-release.apk
+- versionName: 0.8.9
+  versionCode: 66
+  commit: 97a747101dec74c3e3ce9a782fab3ef43a7ab074
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/michaelWuensch/BitBanana/releases/download/v%v/bitbanana-%v_%c-release.apk
+- versionName: 0.9.0
+  versionCode: 67
+  commit: ad2baf1dcc88daaf6d4da5ac78ac68c993ae72ca
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/michaelWuensch/BitBanana/releases/download/v%v/bitbanana-%v_%c-release.apk
+- versionName: 0.9.2
+  versionCode: 70
+  commit: 588461693c9fcafc53ece6ce75a1eb6584433284
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/michaelWuensch/BitBanana/releases/download/v%v/bitbanana-%v_%c-release.apk
+- versionName: 0.9.3
+  versionCode: 71
+  commit: 8fad8f8a0c83e8b85d6c791b2fd22edc7409bfed
+  subdir: app
+  gradle:
+  - true
+- versionName: 0.9.4
+  versionCode: 72
+  commit: 2883cb2398dc6229109b59ba59f75933b8a7f8ac
+  subdir: app
+  gradle:
+  - true
+- versionName: 0.9.5
+  versionCode: 73
+  commit: dd1b0a180a2324b3fe3c15f0f87aa08c4faed219
+  subdir: app
+  gradle:
+  - true
+- versionName: 0.9.6
+  versionCode: 74
+  commit: 521230daea731aabbbcf2379f91836fafa569981
+  subdir: app
+  gradle:
+  - true
+- versionName: 0.9.7
+  versionCode: 75
+  commit: 6de4a403032ae48fffd047a970bb88d030237e29
+  subdir: app
+  gradle:
+  - true
+- versionName: 0.9.8
+  versionCode: 76
+  commit: 7cf05800a8318a68b907ba06710869721e1178c6
+  subdir: app
+  gradle:
+  - true
+- versionName: 0.9.9
+  versionCode: 77
+  commit: 39007fc769cb380eadfcc58066b64102ef625f82
+  subdir: app
+  gradle:
+  - true
+- versionName: 1.0.0
+  versionCode: 78
+  commit: d3e19f9561b9b3b8e0fc8a92757e6bf9f0006296
+  subdir: app
+  gradle:
+  - true
+AllowedAPKSigningKeys: 59034f46ae31a6989793d91cadc334425342c2724153126ed5f7e212cad6ba1f
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 78
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called bitbanana
+
+
+
+================================================================================
+APP: bus
+================================================================================
+
+Package Name: com.games.bus.arrival
+APK File: bus.apk
+
+Status: ❌ NOT FOUND ON F-DROID
+--------------------------------------------------------------------------------
+No metadata found for this package name.
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called bus
+
+
+
+================================================================================
+APP: calc
+================================================================================
+
+Package Name: com.icalculator
+APK File: calc.apk
+
+Status: ❌ NOT FOUND ON F-DROID
+--------------------------------------------------------------------------------
+No metadata found for this package name.
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called calc
+
+
+
+================================================================================
+APP: easter eggs
+================================================================================
+
+Package Name: com.dede.android_eggs
+APK File: easter eggs.apk
+
+Status: ✅ FOUND ON F-DROID
+--------------------------------------------------------------------------------
+Full F-Droid Metadata (YAML):
+--------------------------------------------------------------------------------
+Categories:
+- Games
+- Graphics
+- System
+License: Apache-2.0
+AuthorName: Hu Shenghao
+AuthorEmail: dede.hu@qq.com
+SourceCode: https://github.com/hushenghao/AndroidEasterEggs
+IssueTracker: https://github.com/hushenghao/AndroidEasterEggs/issues
+Translation: https://crowdin.com/project/easter-eggs
+Changelog: https://github.com/hushenghao/AndroidEasterEggs/releases
+Donate: https://paypal.me/dede2233
+Liberapay: Hu_Shenghao
+AutoName: Easter Eggs
+RepoType: git
+Repo: https://github.com/hushenghao/AndroidEasterEggs.git
+Binaries: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-foss-product-release.apk
+Builds:
+- versionName: 1.9.4
+  versionCode: 27
+  commit: v1.9.4
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+- versionName: 1.9.5
+  versionCode: 28
+  commit: v1.9.5
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+- versionName: 1.9.6
+  versionCode: 29
+  commit: v1.9.6
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  rm:
+  - uninstall
+- versionName: 1.9.7
+  versionCode: 30
+  commit: v1.9.7
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+- versionName: 2.0.0
+  versionCode: 31
+  commit: v2.0.0
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+- versionName: 2.1.0
+  versionCode: 32
+  commit: v2.1.0
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+- versionName: 2.2.2
+  versionCode: 36
+  commit: 3e25db45e291a698e6f01d8d1ddd27b6d6c3df21
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 2.3.0
+  versionCode: 37
+  commit: d3ef7a726ad28e4b0ad7c3f3cf5152765865c315
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 2.4.1
+  versionCode: 39
+  commit: v2.4.1
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 2.5.0
+  versionCode: 40
+  commit: v2.5.0
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 2.5.1
+  versionCode: 41
+  commit: v2.5.1
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 2.6.1
+  versionCode: 43
+  commit: v2.6.1
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 2.6.3
+  versionCode: 46
+  commit: v2.6.3
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 3.0.0
+  versionCode: 47
+  commit: ede33553f340dbfcfddf311fb4f514fbe602d149
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 3.0.1
+  versionCode: 48
+  commit: 1c82f4cd5efa5870e7e7337d340f8fd591d4db5b
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/convention/build
+- versionName: 3.1.0
+  versionCode: 52
+  commit: 6675eccba6412267ea855a669ada83ead5162e09
+  subdir: app
+  gradle:
+  - foss
+  - product
+  scandelete:
+  - build-logic/convention/build
+- versionName: 3.2.0
+  versionCode: 55
+  commit: 34ee52e6f520d3ef4cb08cdf04ddbb6a815d551c
+  subdir: app
+  gradle:
+  - foss
+  - product
+  prebuild: sed -i -e 's/implementation("\(.*\)", /add("\1Implementation", /g' build.gradle.kts
+  scandelete:
+  - build-logic/convention/build
+- versionName: 3.3.0
+  versionCode: 57
+  commit: 146162c2aa06fa06f6c6cb4e1a001bacd98c5a88
+  subdir: app
+  gradle:
+  - foss
+  - product
+  scandelete:
+  - build-logic/convention/build
+- versionName: 3.4.0
+  versionCode: 59
+  commit: 8cc7a92ae229a24ecf754c3218ac89f8e58e048d
+  subdir: app
+  gradle:
+  - foss
+  - product
+  scandelete:
+  - build-logic/convention/build
+- versionName: 4.0.0
+  versionCode: 64
+  commit: 79780a824a59008ca5c44b7836a64abffe752440
+  subdir: app
+  gradle:
+  - foss
+  - product
+  scandelete:
+  - build-logic/convention/build
+- versionName: 4.1.0
+  versionCode: 65
+  commit: 3cc05104cbc8db932db9a365f0549b8b9765cb31
+  subdir: app
+  gradle:
+  - foss
+  - product
+  scandelete:
+  - build-logic/convention/build
+AllowedAPKSigningKeys: 2e9e0ce7c37d0502aa5173ae9f96a190005099f1adb9f89c68d0ca01f63fa61d
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[\d.]+$
+UpdateCheckData: app/build.gradle.kts|versionCode\s=\s(\d+)|.|versionName\s=\s"(.*)"
+CurrentVersion: 4.1.0
+CurrentVersionCode: 65
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called easter eggs
+
+
+
+================================================================================
+APP: eastereggs
+================================================================================
+
+Package Name: com.dede.android_eggs
+APK File: eastereggs.apk
+
+Status: ✅ FOUND ON F-DROID
+--------------------------------------------------------------------------------
+Full F-Droid Metadata (YAML):
+--------------------------------------------------------------------------------
+Categories:
+- Games
+- Graphics
+- System
+License: Apache-2.0
+AuthorName: Hu Shenghao
+AuthorEmail: dede.hu@qq.com
+SourceCode: https://github.com/hushenghao/AndroidEasterEggs
+IssueTracker: https://github.com/hushenghao/AndroidEasterEggs/issues
+Translation: https://crowdin.com/project/easter-eggs
+Changelog: https://github.com/hushenghao/AndroidEasterEggs/releases
+Donate: https://paypal.me/dede2233
+Liberapay: Hu_Shenghao
+AutoName: Easter Eggs
+RepoType: git
+Repo: https://github.com/hushenghao/AndroidEasterEggs.git
+Binaries: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-foss-product-release.apk
+Builds:
+- versionName: 1.9.4
+  versionCode: 27
+  commit: v1.9.4
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+- versionName: 1.9.5
+  versionCode: 28
+  commit: v1.9.5
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+- versionName: 1.9.6
+  versionCode: 29
+  commit: v1.9.6
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  rm:
+  - uninstall
+- versionName: 1.9.7
+  versionCode: 30
+  commit: v1.9.7
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+- versionName: 2.0.0
+  versionCode: 31
+  commit: v2.0.0
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+- versionName: 2.1.0
+  versionCode: 32
+  commit: v2.1.0
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+- versionName: 2.2.2
+  versionCode: 36
+  commit: 3e25db45e291a698e6f01d8d1ddd27b6d6c3df21
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 2.3.0
+  versionCode: 37
+  commit: d3ef7a726ad28e4b0ad7c3f3cf5152765865c315
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 2.4.1
+  versionCode: 39
+  commit: v2.4.1
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-17-jdk-headless
+  - update-java-alternatives -a
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 2.5.0
+  versionCode: 40
+  commit: v2.5.0
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 2.5.1
+  versionCode: 41
+  commit: v2.5.1
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 2.6.1
+  versionCode: 43
+  commit: v2.6.1
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 2.6.3
+  versionCode: 46
+  commit: v2.6.3
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 3.0.0
+  versionCode: 47
+  commit: ede33553f340dbfcfddf311fb4f514fbe602d149
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/build
+- versionName: 3.0.1
+  versionCode: 48
+  commit: 1c82f4cd5efa5870e7e7337d340f8fd591d4db5b
+  subdir: app
+  gradle:
+  - true
+  binary: https://github.com/hushenghao/AndroidEasterEggs/releases/download/v%v/easter_eggs_%v_%c-release.apk
+  scandelete:
+  - build-logic/convention/build
+- versionName: 3.1.0
+  versionCode: 52
+  commit: 6675eccba6412267ea855a669ada83ead5162e09
+  subdir: app
+  gradle:
+  - foss
+  - product
+  scandelete:
+  - build-logic/convention/build
+- versionName: 3.2.0
+  versionCode: 55
+  commit: 34ee52e6f520d3ef4cb08cdf04ddbb6a815d551c
+  subdir: app
+  gradle:
+  - foss
+  - product
+  prebuild: sed -i -e 's/implementation("\(.*\)", /add("\1Implementation", /g' build.gradle.kts
+  scandelete:
+  - build-logic/convention/build
+- versionName: 3.3.0
+  versionCode: 57
+  commit: 146162c2aa06fa06f6c6cb4e1a001bacd98c5a88
+  subdir: app
+  gradle:
+  - foss
+  - product
+  scandelete:
+  - build-logic/convention/build
+- versionName: 3.4.0
+  versionCode: 59
+  commit: 8cc7a92ae229a24ecf754c3218ac89f8e58e048d
+  subdir: app
+  gradle:
+  - foss
+  - product
+  scandelete:
+  - build-logic/convention/build
+- versionName: 4.0.0
+  versionCode: 64
+  commit: 79780a824a59008ca5c44b7836a64abffe752440
+  subdir: app
+  gradle:
+  - foss
+  - product
+  scandelete:
+  - build-logic/convention/build
+- versionName: 4.1.0
+  versionCode: 65
+  commit: 3cc05104cbc8db932db9a365f0549b8b9765cb31
+  subdir: app
+  gradle:
+  - foss
+  - product
+  scandelete:
+  - build-logic/convention/build
+AllowedAPKSigningKeys: 2e9e0ce7c37d0502aa5173ae9f96a190005099f1adb9f89c68d0ca01f63fa61d
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[\d.]+$
+UpdateCheckData: app/build.gradle.kts|versionCode\s=\s(\d+)|.|versionName\s=\s"(.*)"
+CurrentVersion: 4.1.0
+CurrentVersionCode: 65
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called eastereggs
+
+
+
+================================================================================
+APP: flash
+================================================================================
+
+Package Name: com.torch.lampe.flashlight
+APK File: flash.apk
+
+Status: ❌ NOT FOUND ON F-DROID
+--------------------------------------------------------------------------------
+No metadata found for this package name.
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called flash
+
+
+
+================================================================================
+APP: foss
+================================================================================
+
+Package Name: chat.delta.lite.beta.test
+APK File: foss.apk
+
+Status: ❌ NOT FOUND ON F-DROID
+--------------------------------------------------------------------------------
+No metadata found for this package name.
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called foss
+
+
+
+================================================================================
+APP: freeze
+================================================================================
+
+Package Name: cf.playhi.freezeyou
+APK File: freeze.apk
+
+Status: ✅ FOUND ON F-DROID
+--------------------------------------------------------------------------------
+Full F-Droid Metadata (YAML):
+--------------------------------------------------------------------------------
+Categories:
+- System
+License: Apache-2.0
+AuthorEmail: contact@zidon.net
+WebSite: https://www.freezeyou.net
+SourceCode: https://github.com/FreezeYou/FreezeYou
+IssueTracker: https://github.com/FreezeYou/FreezeYou/issues
+Translation: https://github.com/FreezeYou/FreezeYou/blob/master/README_Translation.md
+AutoName: FreezeYou!
+RepoType: git
+Repo: https://github.com/FreezeYou/FreezeYou.git
+Builds:
+- versionName: 11.0.146.20220206
+  versionCode: 146
+  commit: c57356666928b57974999fe76657e4cd8cfcc4b4
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-11-jdk-headless
+  - update-alternatives --auto java
+  gradle:
+  - true
+  srclibs:
+  - MMKV@49bbae1a97a118a435b5f1a1ae42d87be121571a
+  prebuild:
+  - sed -i -e '/dependencies {/a implementation "com.github.GCX-HCI:tray:v0.12.0"'
+    build.gradle
+  - sed -i -e '/repositories {/a maven { url "https://jitpack.io" }' ../build.gradle
+  - JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64 $$SDK$$/tools/bin/sdkmanager 'cmake;3.18.1'
+    > /dev/null
+  - sed -i -e '/#define MMKV_DISABLE_CRYPT/s|//||' -e '/#define MMKV_DISABLE_FLUTTER/s|//||'
+    $$MMKV$$/Core/MMKVPredef.h
+  scandelete:
+  - app/libs/*.aar
+  build:
+  - pushd $$MMKV$$/Android/MMKV/mmkv
+  - gradle assembleRelease
+  - popd
+  - mv $$MMKV$$/Android/MMKV/mmkv/build/outputs/aar/mmkv-DefaultCpp-release.aar libs
+  ndk: r21e
+- versionName: 11.2.148.20220409-gh
+  versionCode: 148
+  commit: 417f55571c89a2ed56788e9c59ae835f86e51949
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-11-jdk-headless
+  - update-alternatives --auto java
+  gradle:
+  - true
+  srclibs:
+  - MMKV@49bbae1a97a118a435b5f1a1ae42d87be121571a
+  prebuild:
+  - sed -i -e '/dependencies {/a implementation "com.github.GCX-HCI:tray:v0.12.0"'
+    build.gradle
+  - sed -i -e '/repositories {/a maven { url "https://jitpack.io" }' ../build.gradle
+  - JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64 $$SDK$$/tools/bin/sdkmanager 'cmake;3.18.1'
+    > /dev/null
+  - sed -i -e '/#define MMKV_DISABLE_CRYPT/s|//||' -e '/#define MMKV_DISABLE_FLUTTER/s|//||'
+    $$MMKV$$/Core/MMKVPredef.h
+  scandelete:
+  - app/libs/*.aar
+  build:
+  - pushd $$MMKV$$/Android/MMKV/mmkv
+  - gradle assembleRelease
+  - popd
+  - mv $$MMKV$$/Android/MMKV/mmkv/build/outputs/aar/mmkv-DefaultCpp-release.aar libs
+  ndk: r21e
+- versionName: 11.3.149.20220512-gh
+  versionCode: 149
+  commit: b5930316db0a1eee9019ab782274d9b5a61116fd
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-11-jdk-headless
+  - update-alternatives --auto java
+  gradle:
+  - true
+  srclibs:
+  - MMKV@49bbae1a97a118a435b5f1a1ae42d87be121571a
+  prebuild:
+  - sed -i -e '/dependencies {/a implementation "com.github.GCX-HCI:tray:v0.12.0"'
+    build.gradle
+  - sed -i -e '/repositories {/a maven { url "https://jitpack.io" }' ../build.gradle
+  - JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64 $$SDK$$/tools/bin/sdkmanager 'cmake;3.18.1'
+    > /dev/null
+  - sed -i -e '/#define MMKV_DISABLE_CRYPT/s|//||' -e '/#define MMKV_DISABLE_FLUTTER/s|//||'
+    $$MMKV$$/Core/MMKVPredef.h
+  scandelete:
+  - app/libs/*.aar
+  build:
+  - pushd $$MMKV$$/Android/MMKV/mmkv
+  - gradle assembleRelease
+  - popd
+  - mv $$MMKV$$/Android/MMKV/mmkv/build/outputs/aar/mmkv-DefaultCpp-release.aar libs
+  ndk: r21e
+- versionName: 11.4.150.20220516-gh
+  versionCode: 150
+  commit: 8afed6b0a3ff3ef644eed0d9ae8d13d92ae907cf
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-11-jdk-headless
+  - update-alternatives --auto java
+  gradle:
+  - true
+  srclibs:
+  - MMKV@49bbae1a97a118a435b5f1a1ae42d87be121571a
+  prebuild:
+  - sed -i -e '/dependencies {/a implementation "com.github.GCX-HCI:tray:v0.12.0"'
+    build.gradle
+  - sed -i -e '/repositories {/a maven { url "https://jitpack.io" }' ../build.gradle
+  - JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64 $$SDK$$/tools/bin/sdkmanager 'cmake;3.18.1'
+    > /dev/null
+  - sed -i -e '/#define MMKV_DISABLE_CRYPT/s|//||' -e '/#define MMKV_DISABLE_FLUTTER/s|//||'
+    $$MMKV$$/Core/MMKVPredef.h
+  scandelete:
+  - app/libs/*.aar
+  build:
+  - pushd $$MMKV$$/Android/MMKV/mmkv
+  - gradle assembleRelease
+  - popd
+  - mv $$MMKV$$/Android/MMKV/mmkv/build/outputs/aar/mmkv-DefaultCpp-release.aar libs
+  ndk: r21e
+- versionName: 11.5.151.20220530-gh
+  versionCode: 151
+  commit: 54f9da441764406e13463348b14c5cc0e485a718
+  subdir: app
+  sudo:
+  - apt-get update
+  - apt-get install -y openjdk-11-jdk-headless
+  - update-alternatives --auto java
+  gradle:
+  - true
+  srclibs:
+  - MMKV@49bbae1a97a118a435b5f1a1ae42d87be121571a
+  prebuild:
+  - sed -i -e '/dependencies {/a implementation "com.github.GCX-HCI:tray:v0.12.0"'
+    build.gradle
+  - sed -i -e '/repositories {/a maven { url "https://jitpack.io" }' ../build.gradle
+  - JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64 $$SDK$$/tools/bin/sdkmanager 'cmake;3.18.1'
+    > /dev/null
+  - sed -i -e '/#define MMKV_DISABLE_CRYPT/s|//||' -e '/#define MMKV_DISABLE_FLUTTER/s|//||'
+    $$MMKV$$/Core/MMKVPredef.h
+  scandelete:
+  - app/libs/*.aar
+  build:
+  - pushd $$MMKV$$/Android/MMKV/mmkv
+  - gradle assembleRelease
+  - popd
+  - mv $$MMKV$$/Android/MMKV/mmkv/build/outputs/aar/mmkv-DefaultCpp-release.aar libs
+  ndk: r21e
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^V[\d.]+\(
+CurrentVersion: 11.5.151.20220530-gh
+CurrentVersionCode: 151
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called freeze
+
+
+
+================================================================================
+APP: jewel
+================================================================================
+
+Package Name: com.v2r.waterworld.google
+APK File: jewel.apk
+
+Status: ❌ NOT FOUND ON F-DROID
+--------------------------------------------------------------------------------
+No metadata found for this package name.
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called jewel
+
+
+
+================================================================================
+APP: notes
+================================================================================
+
+Package Name: com.simplemobiletools.notes
+APK File: notes.apk
+
+Status: ✅ FOUND ON F-DROID
+--------------------------------------------------------------------------------
+Full F-Droid Metadata (YAML):
+--------------------------------------------------------------------------------
+Categories:
+- Writing
+License: GPL-3.0-only
+AuthorName: Tibor Kaputa
+AuthorEmail: hello@simplemobiletools.com
+WebSite: https://simplemobiletools.com
+SourceCode: https://github.com/SimpleMobileTools/Simple-Notes
+IssueTracker: https://github.com/SimpleMobileTools/Simple-Notes/issues
+Changelog: https://github.com/SimpleMobileTools/Simple-Notes/blob/HEAD/CHANGELOG.md
+Donate: https://simplemobiletools.com/donate
+Bitcoin: 19Hc8A7sWGud8sP19VXDC5a5j28UyJfpyJ
+Litecoin: LYACbHTKaM9ZubKQGxJ4NRyVy1gHUuztRP
+AutoName: Notes
+Description: '<b>NOTE</b>: Starting with version 6.0 this app is no longer developed
+  and was
+
+  replaced by https://f-droid.org/packages/com.simplemobiletools.notes.pro. You are
+  encouraged to uninstall
+
+  this one and install the new one.
+
+
+  To learn more about this change you can read
+
+  <a href="https://medium.com/@tibbi/some-simple-mobile-tools-apps-are-becoming-paid-d053268f0fb2">here</a>'
+RepoType: git
+Repo: https://github.com/SimpleMobileTools/Simple-Notes
+Builds:
+- versionName: '1.6'
+  versionCode: 6
+  commit: 75b23ffd313a542175802328187996b5f0a826c9
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.7'
+  versionCode: 7
+  commit: '1.7'
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.8'
+  versionCode: 8
+  commit: '1.8'
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.9'
+  versionCode: 9
+  commit: '1.9'
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.10'
+  versionCode: 10
+  commit: '1.10'
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.11'
+  versionCode: 11
+  commit: '1.11'
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.12'
+  versionCode: 12
+  commit: '1.12'
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.13'
+  versionCode: 13
+  commit: '1.13'
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.14'
+  versionCode: 14
+  commit: '1.14'
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.16'
+  versionCode: 16
+  commit: '1.16'
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.18'
+  versionCode: 18
+  commit: '1.18'
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.19'
+  versionCode: 19
+  commit: '1.19'
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.21'
+  versionCode: 21
+  commit: '1.21'
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.22'
+  versionCode: 22
+  commit: '1.22'
+  subdir: app
+  gradle:
+  - true
+- versionName: '1.24'
+  versionCode: 24
+  commit: '1.24'
+  subdir: app
+  gradle:
+  - true
+- versionName: 2.0.1
+  versionCode: 26
+  commit: 2.0.1
+  subdir: app
+  gradle:
+  - true
+- versionName: 2.0.2
+  versionCode: 27
+  commit: 2.0.2
+  subdir: app
+  gradle:
+  - true
+- versionName: 2.0.3
+  versionCode: 28
+  commit: 2.0.3
+  subdir: app
+  gradle:
+  - true
+- versionName: 2.1.0
+  versionCode: 30
+  commit: 2.1.0
+  subdir: app
+  gradle:
+  - true
+- versionName: 2.1.1
+  versionCode: 31
+  commit: 2.1.1
+  subdir: app
+  gradle:
+  - true
+- versionName: 2.1.2
+  versionCode: 32
+  commit: 2.1.2
+  subdir: app
+  gradle:
+  - true
+- versionName: 2.2.0
+  versionCode: 33
+  commit: 2.2.0
+  subdir: app
+  gradle:
+  - true
+- versionName: 2.2.1
+  versionCode: 34
+  commit: 2.2.1
+  subdir: app
+  gradle:
+  - true
+- versionName: 2.2.2
+  versionCode: 35
+  commit: 2.2.2
+  subdir: app
+  gradle:
+  - true
+- versionName: 2.2.3
+  versionCode: 36
+  commit: 2.2.3
+  subdir: app
+  gradle:
+  - true
+- versionName: 2.2.4
+  versionCode: 37
+  commit: 2.2.4
+  subdir: app
+  gradle:
+  - true
+- versionName: 2.3.0
+  versionCode: 38
+  commit: 2.3.0
+  subdir: app
+  gradle:
+  - true
+- versionName: 2.5.0
+  versionCode: 40
+  commit: 2.5.0
+  subdir: app
+  gradle:
+  - true
+- versionName: 3.0.1
+  versionCode: 43
+  commit: 3.0.1
+  subdir: app
+  gradle:
+  - true
+- versionName: 3.1.0
+  versionCode: 44
+  commit: 3.1.0
+  subdir: app
+  gradle:
+  - true
+- versionName: 3.1.1
+  versionCode: 45
+  commit: 3.1.1
+  subdir: app
+  gradle:
+  - true
+- versionName: 3.1.2
+  versionCode: 46
+  commit: 3.1.2
+  subdir: app
+  gradle:
+  - true
+- versionName: 3.2.0
+  versionCode: 47
+  commit: 3.2.0
+  subdir: app
+  gradle:
+  - true
+- versionName: 4.0.0
+  versionCode: 48
+  commit: 4.0.0
+  subdir: app
+  gradle:
+  - true
+- versionName: 4.1.0
+  versionCode: 49
+  commit: 4.1.0
+  subdir: app
+  gradle:
+  - true
+- versionName: 4.2.0
+  versionCode: 50
+  commit: 4.2.0
+  subdir: app
+  gradle:
+  - true
+- versionName: 4.3.0
+  versionCode: 51
+  commit: 4.3.0
+  subdir: app
+  gradle:
+  - true
+- versionName: 5.0.0
+  versionCode: 52
+  commit: 5.0.0
+  subdir: app
+  gradle:
+  - true
+- versionName: 5.0.1
+  versionCode: 53
+  commit: 5.0.1
+  subdir: app
+  gradle:
+  - true
+- versionName: 5.0.2
+  versionCode: 54
+  commit: 5.0.2
+  subdir: app
+  gradle:
+  - true
+ArchivePolicy: 0
+AutoUpdateMode: None
+UpdateCheckMode: None
+CurrentVersion: 5.0.2
+CurrentVersionCode: 54
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+<b>NOTE</b>: Starting with version 6.0 this app is no longer developed and was
+replaced by https://f-droid.org/packages/com.simplemobiletools.notes.pro. You are encouraged to uninstall
+this one and install the new one.
+
+To learn more about this change you can read
+<a href="https://medium.com/@tibbi/some-simple-mobile-tools-apps-are-becoming-paid-d053268f0fb2">here</a>
+
+
+
+================================================================================
+APP: spotify
+================================================================================
+
+Package Name: com.spotify.music
+APK File: spotify.apk
+
+Status: ❌ NOT FOUND ON F-DROID
+--------------------------------------------------------------------------------
+No metadata found for this package name.
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called spotify
+
+
+
+================================================================================
+APP: todo
+================================================================================
+
+Package Name: com.jeffprod.todo
+APK File: todo.apk
+
+Status: ❌ NOT FOUND ON F-DROID
+--------------------------------------------------------------------------------
+No metadata found for this package name.
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called todo
+
+
+
+================================================================================
+APP: trivia
+================================================================================
+
+Package Name: edu.ranken.ashelton.multiplechoicequizgame
+APK File: trivia.apk
+
+Status: ❌ NOT FOUND ON F-DROID
+--------------------------------------------------------------------------------
+No metadata found for this package name.
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called trivia
+
+
+
+================================================================================
+APP: weather
+================================================================================
+
+Package Name: com.coloros.weather2
+APK File: weather.apk
+
+Status: ❌ NOT FOUND ON F-DROID
+--------------------------------------------------------------------------------
+No metadata found for this package name.
+
+Description Used (from get_app_description):
+--------------------------------------------------------------------------------
+(Generic fallback description)
+A mobile application called weather
+
+
+
+================================================================================
+SUMMARY
+================================================================================
+Total apps processed: 17
+Found on F-Droid: 7
+Not found on F-Droid: 10
+================================================================================
